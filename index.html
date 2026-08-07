@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio Virtual - Segunda Ley de Newton</title>
+    <link rel="stylesheet" href="laboratorio.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🔬 Laboratorio Virtual de Física</h1>
+    <h2>Relación entre Fuerza, Masa y Aceleración</h2>
+</header>
+
+
+<section class="laboratorio">
+
+    <h3>⚙️ Configuración del Experimento</h3>
+
+    <label>
+        Fuerza aplicada (N):
+        <input type="number" id="fuerza" value="10">
+    </label>
+
+    <br>
+
+    <label>
+        Masa del objeto (kg):
+        <input type="number" id="masa" value="5">
+    </label>
+
+    <br><br>
+
+    <div class="botones">
+        <button onclick="iniciarExperimento()">
+            Iniciar experimento
+        </button>
+
+        <button class="btn-secundario" onclick="reiniciarCarrera()">
+            Reiniciar carro
+        </button>
+
+        <button class="btn-secundario" onclick="limpiarRegistro()">
+            Borrar registro
+        </button>
+    </div>
+
+    <p id="mensajeExperimento" class="mensaje">Listo para arrancar el experimento.</p>
+    <div id="resumenProceso" class="resumen-proceso">Aquí aparecerá el resumen del recorrido.</div>
+
+    <div class="panel">
+
+        <h3>Resultados</h3>
+
+        <p>
+            Fuerza:
+            <span id="resultadoFuerza">0</span> N
+        </p>
+
+        <p>
+            Masa:
+            <span id="resultadoMasa">0</span> kg
+        </p>
+
+        <p>
+            Aceleración:
+            <span id="resultadoAceleracion">0</span> m/s²
+        </p>
+        <p id="formulaAceleracion" class="formula">a = F / m</p>
+
+    </div>
+
+
+    <div class="pista">
+
+        <div class="regla" aria-label="Regla de distancia">
+            <div class="regla__marcador" id="marcadorRegla"></div>
+            <div class="regla__texto" id="valorMetro">0.0 m</div>
+        </div>
+
+        <div class="meta" id="metaCarrera">META</div>
+
+        <div class="carro-contenedor">
+            <div class="arbol"></div>
+            <div class="planta"></div>
+            <div id="moneda">🪙 <span id="valorMasa">5 kg</span></div>
+            <div id="carrito">🚗</div>
+        </div>
+
+    </div>
+
+
+</section>
+
+<section class="analisis">
+
+<h2>📋 Registro del experimento</h2>
+
+<table>
+
+<tr>
+<th>Fuerza</th>
+<th>Masa</th>
+<th>Aceleración</th>
+</tr>
+
+<tbody id="tabla">
+
+</tbody>
+
+</table>
+
+<div class="analisis-graficos">
+    <div class="grafico-card">
+        <h3>📈 Aceleración por experimento</h3>
+        <svg id="graficoAceleracion" class="grafico-svg" viewBox="0 0 340 220"></svg>
+    </div>
+
+    <div class="grafico-card">
+        <h3>📊 Relación Fuerza–Aceleración</h3>
+        <svg id="graficoRelacion" class="grafico-svg" viewBox="0 0 340 220"></svg>
+    </div>
+</div>
+
+<div id="resumenAnalisis" class="resumen-analisis">
+    <p>Aún no hay datos para analizar.</p>
+</div>
+
+<h2>Observaciones</h2>
+
+<p>
+Antes del experimento:
+</p>
+
+<ul>
+<li>Se seleccionaron los valores iniciales de fuerza y masa.</li>
+<li>Se verificó el funcionamiento del laboratorio virtual.</li>
+</ul>
+
+
+<p>
+Durante el experimento:
+</p>
+
+<ul>
+<li>Se modificaron los valores de fuerza y masa.</li>
+<li>Se observó el cambio en la aceleración del objeto.</li>
+</ul>
+
+
+<h2>Conclusión</h2>
+
+<p>
+El experimento demuestra que al aumentar la fuerza aplicada,
+la aceleración aumenta. También se evidencia que cuando la masa
+incrementa, el objeto requiere mayor fuerza para acelerar.
+Esto comprueba la segunda ley de Newton.
+</p>
+
+<section class="creditos">
+    <h2>Créditos</h2>
+    <p>Joel David Paternina Hernández</p>
+    <p>Actividad desarrollada con fines académicos.</p>
+</section>
+
+</section>
+
+
+<script src="laboratorio.js"></script>
+
+</body>
+</html>
